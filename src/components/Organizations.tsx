@@ -49,7 +49,7 @@ export const Organizations: React.FC = () => {
         <SectionHeader
           eyebrow="KEPEMIMPINAN & DEDIKASI"
           title="Pengalaman Organisasi"
-          subtitle="Empat tahun rekam jejak kepemimpinan, manajemen tim, tata kelola organisasi, dan strategi komunikasi visual."
+          subtitle="Lima tahun rekam jejak kepemimpinan, manajemen tim, tata kelola organisasi, dan strategi komunikasi visual."
           align="center"
         />
 
@@ -57,7 +57,7 @@ export const Organizations: React.FC = () => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
           <div className="p-4 rounded-2xl bg-white border border-brand-border-pink text-center shadow-xs">
             <span className="text-xl font-bold font-serif text-brand-rose-pink block mb-1">
-              4+ Tahun
+              5+ Tahun
             </span>
             <span className="text-xs text-brand-muted-gray">Dedikasi Kontinu</span>
           </div>

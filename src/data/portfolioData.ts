@@ -70,11 +70,12 @@ export const portfolioData = {
     heroGreeting: "HALO, SAYA",
     professionalTitle: "Lulusan Teknik Produksi Migas",
     subtitle: "D-IV Teknik Produksi Migas | K3 Operator Migas BNSP Certified | Creative & AI Content Creator",
-    summary: "Lulusan Teknik Produksi Migas yang memiliki ketertarikan pada industri minyak dan gas bumi, khususnya operasi produksi, operasi lapangan, serta keselamatan kerja. Memiliki sertifikasi K3 Operator Migas, pengalaman organisasi selama empat tahun di bidang media dan kemampuan di bidang desain grafis serta pembuatan konten berbasis kecerdasan buatan (AI).",
+    summary: "Lulusan Teknik Produksi Migas yang memiliki ketertarikan pada industri minyak dan gas bumi, khususnya operasi produksi, operasi lapangan, serta keselamatan kerja. Memiliki sertifikasi K3 Operator Migas dan pengalaman organisasi selama lima tahun di bidang media. Memiliki kemampuan di bidang desain grafis serta pembuatan konten berbasis kecerdasan buatan (AI).",
     location: "Ambon, Maluku, Indonesia",
     phone: "+62 822-3907-8782",
     email: "indyassel@gmail.com",
     linkedin: "https://linkedin.com/in/indyassel",
+    instagram: "https://www.instagram.com/indyassel",
     instagramPhoto: "https://instagram.com/nilensco",
     cvUrl: "https://s.id/CVIndyAssel",
     avatarPath: "/images/profile.jpeg",
@@ -85,7 +86,7 @@ export const portfolioData = {
     subheading: "Get to Know Me Better",
     paragraphs: [
       "Saya merupakan lulusan baru D-IV Teknik Produksi Minyak dan Gas Politeknik Negeri Ambon dengan minat yang kuat pada industri minyak dan gas bumi, khususnya bidang operasi produksi, operasi lapangan, dan keselamatan proses. Memiliki sertifikasi K3 Operator Migas serta pemahaman dasar mengenai proses produksi migas, standar keselamatan operasional, dan identifikasi bahaya di lingkungan kerja.",
-      "Selain kompetensi teknis, saya memiliki pengalaman organisasi selama empat tahun di bidang media dan komunikasi, dengan fokus pada desain grafis, pengembangan konten visual, serta pengelolaan dan evaluasi desain. Pengalaman tersebut mencakup peran sebagai Sekretaris Bidang Media, Ketua Departemen Syiar dan Media, Majelis Pertimbangan Organisasi yang merangkap sebagai pendamping Departemen Syiar dan Media dalam memberikan arahan dan evaluasi desain. Saya juga memiliki pengalaman sebagai freelancer di bidang fotografi dan editing, serta pembuatan konten digital berbasis kecerdasan buatan (AI).",
+      "Selain kompetensi teknis, saya memiliki pengalaman organisasi selama lima tahun di bidang media dan komunikasi, dengan fokus pada desain grafis, pengembangan konten visual, serta pengelolaan dan evaluasi desain. Pengalaman tersebut mencakup peran sebagai Sekretaris Bidang Media, Ketua Departemen Syiar dan Media, Majelis Pertimbangan Organisasi yang merangkap sebagai pendamping Departemen Syiar dan Media dalam memberikan arahan dan evaluasi desain. Saya juga memiliki pengalaman sebagai freelancer di bidang fotografi dan editing, serta pembuatan konten digital berbasis kecerdasan buatan (AI).",
       "Saya merupakan pribadi yang adaptif, kreatif, komunikatif, dan memiliki motivasi tinggi untuk terus mengembangkan kompetensi, baik di bidang teknik maupun kreatif, serta memberikan kontribusi positif bagi perusahaan."
     ],
     highlights: [
@@ -101,7 +102,7 @@ export const portfolioData = {
       },
       {
         title: "Kepemimpinan & Organisasi",
-        description: "Pengalaman 4 tahun kepengurusan hingga MPO, memimpin tim media dan komunikasi.",
+        description: "Pengalaman 5 tahun kepengurusan hingga MPO, memimpin tim media dan komunikasi.",
         icon: "Users"
       },
       {
@@ -392,7 +393,9 @@ export const portfolioData = {
         "Adobe Lightroom",
         "Canva",
         "CapCut",
-        "Teknologi AI"
+        "Teknologi AI",
+        "IbisPaint X",
+        "Procreate"
       ],
       iconName: "Laptop"
     },

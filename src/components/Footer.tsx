@@ -56,12 +56,12 @@ export const Footer: React.FC = () => {
             </a>
 
             <a
-              href={profile.instagramPhoto}
+              href={profile.instagram}
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full bg-brand-soft-pink/40 border border-brand-border-pink text-brand-charcoal hover:bg-brand-rose-pink hover:text-white hover:border-brand-rose-pink flex items-center justify-center transition-all duration-200 shadow-xs"
-              aria-label="Instagram Portfolio (@nilensco)"
-              title="Instagram Photography (@nilensco)"
+              aria-label="Instagram (@indyassel)"
+              title="Instagram (@indyassel)"
             >
               <Instagram className="w-4 h-4" />
             </a>
